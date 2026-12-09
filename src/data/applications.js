@@ -1,0 +1,38 @@
+export const applications = [
+  {
+    id: 1,
+    company: "Microsoft",
+    position: "Frontend Developer",
+    location: "Remote",
+    salary: "₦450,000 - ₦600,000",
+    date: "2026-08-15",
+    status: "Interview",
+  },
+  {
+    id: 2,
+    company: "Flutterwave",
+    position: "React Developer",
+    location: "Lagos",
+    salary: "₦400,000 - ₦550,000",
+    date: "2026-08-12",
+    status: "Applied",
+  },
+  {
+    id: 3,
+    company: "Paystack",
+    position: "Frontend Engineer",
+    location: "Lagos",
+    salary: "₦500,000 - ₦700,000",
+    date: "2026-08-10",
+    status: "Rejected",
+  },
+  {
+    id: 4,
+    company: "Andela",
+    position: "Junior Frontend Developer",
+    location: "Remote",
+    salary: "₦350,000 - ₦500,000",
+    date: "2026-08-08",
+    status: "Offer",
+  },
+];
